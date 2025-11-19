@@ -1,0 +1,8 @@
+string task_type
+string target
+int32 priority
+---
+bool success
+string message
+int32 task_id
+float32 estimated_time
